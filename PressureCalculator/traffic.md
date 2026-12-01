@@ -1,12 +1,14 @@
 # Traffic Data: PressureCalculator
 
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 ## Views
 
 ### Daily (最大14日保持)
 | Date | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-11-30 | 0 | 0 |
+| 2026-11-29 | 0 | 0 |
 | 2026-11-28 | 1 | 1 |
 | 2026-11-27 | 0 | 0 |
 | 2026-11-26 | 0 | 0 |
@@ -18,12 +20,11 @@ Last updated: 2026-11-29
 | 2026-11-20 | 1 | 1 |
 | 2026-11-19 | 0 | 0 |
 | 2026-11-18 | 0 | 0 |
-| 2026-11-17 | 1 | 1 |
-| 2026-11-16 | 0 | 0 |
 
 ### Weekly (最大14週保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-W49 | 0 | 0 |
 | 2026-W48 | 2 | 2 |
 | 2026-W47 | 3 | 3 |
 | 2026-W46 | 12 | 2 |
@@ -37,7 +38,6 @@ Last updated: 2026-11-29
 | 2026-W38 | 4 | 3 |
 | 2026-W37 | 1 | 1 |
 | 2026-W36 | 0 | 0 |
-| 2026-W35 | 1 | 1 |
 
 ### Monthly (最大12か月保持)
 | Period | Total Views | Unique Visitors |
@@ -62,6 +62,8 @@ Last updated: 2026-11-29
 ### Daily (最大14日保持)
 | Date | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
+| 2026-11-30 | 5 | 3 |
+| 2026-11-29 | 13 | 8 |
 | 2026-11-28 | 6 | 4 |
 | 2026-11-27 | 7 | 4 |
 | 2026-11-26 | 3 | 3 |
@@ -73,13 +75,12 @@ Last updated: 2026-11-29
 | 2026-11-20 | 4 | 3 |
 | 2026-11-19 | 1 | 1 |
 | 2026-11-18 | 11 | 5 |
-| 2026-11-17 | 20 | 11 |
-| 2026-11-16 | 0 | 0 |
 
 ### Weekly (最大14週保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026-W48 | 58 | 38 |
+| 2026-W49 | 5 | 3 |
+| 2026-W48 | 71 | 46 |
 | 2026-W47 | 47 | 27 |
 | 2026-W46 | 65 | 41 |
 | 2026-W45 | 164 | 66 |
@@ -92,12 +93,11 @@ Last updated: 2026-11-29
 | 2026-W38 | 56 | 35 |
 | 2026-W37 | 41 | 28 |
 | 2026-W36 | 30 | 24 |
-| 2026-W35 | 33 | 20 |
 
 ### Monthly (最大12か月保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026-11 | 344 | 177 |
+| 2026-11 | 362 | 188 |
 | 2026-10 | 305 | 197 |
 | 2026-09 | 196 | 134 |
 | 2026-08 | 128 | 86 |
@@ -110,27 +110,25 @@ Last updated: 2026-11-29
 ### Yearly (無制限)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026 | 1865 | 1077 |
+| 2026 | 1883 | 1088 |
 
 ## Referrers
 
 ### Weekly (最大2週保持)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
+| 2026-W49 | mail.cjlu.edu.cn | 1 | 1 |
+| 2026-W49 | seto77.github.io | 1 | 1 |
 | 2026-W48 | mail.cjlu.edu.cn | 6 | 6 |
 | 2026-W48 | seto77.github.io | 6 | 6 |
 | 2026-W48 | Google | 5 | 5 |
 | 2026-W48 | Bing | 2 | 2 |
-| 2026-W47 | Bing | 9 | 6 |
-| 2026-W47 | github.com | 7 | 4 |
-| 2026-W47 | Google | 6 | 6 |
-| 2026-W47 | mail.cjlu.edu.cn | 5 | 5 |
-| 2026-W47 | search.lilo.org | 1 | 1 |
-| 2026-W47 | seto77.github.io | 1 | 1 |
 
 ### Monthly (最大3か月保持)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
+| 2026-12 | mail.cjlu.edu.cn | 1 | 1 |
+| 2026-12 | seto77.github.io | 1 | 1 |
 | 2026-11 | github.com | 75 | 63 |
 | 2026-11 | Bing | 25 | 17 |
 | 2026-11 | Google | 13 | 13 |
@@ -139,8 +137,6 @@ Last updated: 2026-11-29
 | 2026-11 | seto77.github.io | 7 | 7 |
 | 2026-10 | Bing | 30 | 29 |
 | 2026-10 | github.com | 14 | 14 |
-| 2026-09 | github.com | 28 | 28 |
-| 2026-09 | Bing | 26 | 13 |
 
 ### Yearly (無制限)
 | Period | Referrer | Total Count | Unique |
@@ -149,14 +145,18 @@ Last updated: 2026-11-29
 | 2026 | Google | 351 | 92 |
 | 2026 | Bing | 111 | 89 |
 | 2026 | search.lilo.org | 12 | 12 |
-| 2026 | mail.cjlu.edu.cn | 11 | 11 |
-| 2026 | seto77.github.io | 7 | 7 |
+| 2026 | mail.cjlu.edu.cn | 12 | 12 |
+| 2026 | seto77.github.io | 8 | 8 |
 
 ## Popular Paths
 
 ### Weekly (最大2週保持)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-W49 | /seto77/PressureCalculator | Overview | 2 | 2 |
+| 2026-W49 | /seto77/PressureCalculator/releases | /releases | 1 | 1 |
+| 2026-W49 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 1 | 1 |
+| 2026-W49 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 1 | 1 |
 | 2026-W48 | /seto77/PressureCalculator | Overview | 30 | 15 |
 | 2026-W48 | /seto77/PressureCalculator/releases | /releases | 23 | 13 |
 | 2026-W48 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 6 | 6 |
@@ -165,21 +165,14 @@ Last updated: 2026-11-29
 | 2026-W48 | /seto77/PressureCalculator/tree/master/PressureCalculator | /tree/master/PressureCalculator | 5 | 5 |
 | 2026-W48 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup.Wix | /tree/master/PressureCalculatorSetup.Wix | 5 | 5 |
 | 2026-W48 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 1 | 1 |
-| 2026-W47 | /seto77/PressureCalculator | Overview | 33 | 12 |
-| 2026-W47 | /seto77/PressureCalculator/releases | /releases | 33 | 18 |
-| 2026-W47 | /seto77/PressureCalculator/pulls | /pulls | 13 | 4 |
-| 2026-W47 | /seto77/PressureCalculator/pull/2 | /pull/2 | 6 | 3 |
-| 2026-W47 | /seto77/PressureCalculator/branches | /branches | 6 | 6 |
-| 2026-W47 | /seto77/PressureCalculator/commits | /commits | 6 | 6 |
-| 2026-W47 | /seto77/PressureCalculator/tree/master/PressureCalculator | /tree/master/PressureCalculator | 6 | 6 |
-| 2026-W47 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup.Wix | /tree/master/PressureCalculatorSetup.Wix | 6 | 6 |
-| 2026-W47 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 2 | 2 |
-| 2026-W47 | /seto77/PressureCalculator/blob/master/.gitignore | /blob/master/.gitignore | 1 | 1 |
-| 2026-W47 | /seto77/PressureCalculator/blob/master/README-PORTABLE.txt | /blob/master/README-PORTABLE.txt | 1 | 1 |
 
 ### Monthly (最大3か月保持)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-12 | /seto77/PressureCalculator | Overview | 2 | 2 |
+| 2026-12 | /seto77/PressureCalculator/releases | /releases | 1 | 1 |
+| 2026-12 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 1 | 1 |
+| 2026-12 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 1 | 1 |
 | 2026-11 | /seto77/PressureCalculator | Overview | 148 | 97 |
 | 2026-11 | /seto77/PressureCalculator/releases | /releases | 87 | 53 |
 | 2026-11 | /seto77/PressureCalculator/pulls | /pulls | 48 | 13 |
@@ -206,15 +199,12 @@ Last updated: 2026-11-29
 | 2026-10 | /seto77/PressureCalculator/tree/master/PressureCalculator/ZIP | /tree/master/PressureCalculator/ZIP | 2 | 2 |
 | 2026-10 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup.Wix | /tree/master/PressureCalculatorSetup.Wix | 2 | 2 |
 | 2026-10 | /seto77/PressureCalculator/blob/master/LICENSE.md | /blob/master/LICENSE.md | 1 | 1 |
-| 2026-09 | /seto77/PressureCalculator/releases | /releases | 39 | 26 |
-| 2026-09 | /seto77/PressureCalculator | Overview | 28 | 28 |
-| 2026-09 | /seto77/PressureCalculator/blob/master/LICENSE.md | /blob/master/LICENSE.md | 14 | 14 |
 
 ### Yearly (無制限)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026 | /seto77/PressureCalculator | Overview | 563 | 425 |
-| 2026 | /seto77/PressureCalculator/releases | /releases | 295 | 247 |
+| 2026 | /seto77/PressureCalculator | Overview | 565 | 427 |
+| 2026 | /seto77/PressureCalculator/releases | /releases | 296 | 248 |
 | 2026 | /seto77/PressureCalculator/blob/master/PressureCalculatorSetup/setup.exe | /blob/master/PressureCalculatorSetup/setup.exe | 235 | 102 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup | /tree/master/PressureCalculatorSetup | 178 | 52 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculator | /tree/master/PressureCalculator | 149 | 88 |
@@ -225,10 +215,10 @@ Last updated: 2026-11-29
 | 2026 | /seto77/PressureCalculator/stargazers | /stargazers | 41 | 41 |
 | 2026 | /seto77/PressureCalculator/tree/master/Crystallography | /tree/master/Crystallography | 35 | 29 |
 | 2026 | /seto77/PressureCalculator/pull/2 | /pull/2 | 24 | 12 |
-| 2026 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 22 | 22 |
+| 2026 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 23 | 23 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup.Wix | /tree/master/PressureCalculatorSetup.Wix | 19 | 19 |
 | 2026 | /seto77/PressureCalculator/tree/master/references | /tree/master/references | 17 | 11 |
-| 2026 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 15 | 15 |
+| 2026 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 16 | 16 |
 | 2026 | /seto77/PressureCalculator/commit/3dd41da7cac1be89c050cb4907b22296ad061f78 | /commit/3dd41da7cac1be89c050cb4907b22296ad061f78 | 14 | 14 |
 | 2026 | /seto77/PressureCalculator/commits/master | /commits/master | 14 | 14 |
 | 2026 | /seto77/PressureCalculator/blame/master/LICENSE.md | /blame/master/LICENSE.md | 13 | 13 |
@@ -268,6 +258,7 @@ Last updated: 2026-11-29
 ### Daily (最大14日保持)
 | Date | Stars | Forks | Open Issues | Watchers |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-12-01 | 1 | 0 | 0 | 1 |
 | 2026-11-29 | 1 | 0 | 0 | 1 |
 | 2026-11-28 | 1 | 0 | 0 | 1 |
 | 2026-11-27 | 1 | 0 | 0 | 1 |
@@ -279,11 +270,11 @@ Last updated: 2026-11-29
 | 2026-11-20 | 1 | 0 | 0 | 1 |
 | 2026-11-19 | 1 | 0 | 0 | 1 |
 | 2026-11-18 | 1 | 0 | 0 | 1 |
-| 2026-11-17 | 1 | 0 | 0 | 1 |
 
 ### Weekly (最大14週保持)
 | Period | Stars | Forks | Open Issues | Watchers |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-W49 | 1 | 0 | 0 | 1 |
 | 2026-W48 | 1 | 0 | 0 | 1 |
 | 2026-W47 | 1 | 0 | 0 | 1 |
 | 2026-W46 | 1 | 0 | 0 | 1 |
@@ -297,11 +288,11 @@ Last updated: 2026-11-29
 | 2026-W38 | 1 | 0 | 0 | 1 |
 | 2026-W37 | 1 | 0 | 0 | 1 |
 | 2026-W36 | 1 | 0 | 0 | 1 |
-| 2026-W35 | 1 | 0 | 0 | 1 |
 
 ### Monthly (最大12か月保持)
 | Period | Stars | Forks | Open Issues | Watchers |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-12 | 1 | 0 | 0 | 1 |
 | 2026-11 | 1 | 0 | 0 | 1 |
 | 2026-10 | 1 | 0 | 0 | 1 |
 | 2026-09 | 1 | 0 | 0 | 1 |
@@ -316,4 +307,4 @@ Last updated: 2026-11-29
 | ---- | ---- | ---- | ---- | ---- |
 | 2026 | 1 | 0 | 0 | 1 |
 
-<!-- meta: last_collected_paths=2026-11-29 last_collected_referrers=2026-11-29 -->
+<!-- meta: last_collected_paths=2026-12-01 last_collected_referrers=2026-12-01 -->
