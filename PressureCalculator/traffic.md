@@ -1,12 +1,13 @@
 # Traffic Data: PressureCalculator
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ## Views
 
 ### Daily (最大14日保持)
 | Date | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-12-07 | 1 | 1 |
 | 2026-12-06 | 0 | 0 |
 | 2026-12-05 | 3 | 2 |
 | 2026-12-04 | 0 | 0 |
@@ -18,11 +19,11 @@ Last updated: 2026-12-08
 | 2026-11-28 | 1 | 1 |
 | 2026-11-27 | 0 | 0 |
 | 2026-11-26 | 0 | 0 |
-| 2026-11-25 | 0 | 0 |
 
 ### Weekly (最大14週保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-W50 | 1 | 1 |
 | 2026-W49 | 7 | 6 |
 | 2026-W48 | 2 | 2 |
 | 2026-W47 | 3 | 3 |
@@ -40,7 +41,7 @@ Last updated: 2026-12-08
 ### Monthly (最大12か月保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026-12 | 7 | 6 |
+| 2026-12 | 8 | 7 |
 | 2026-11 | 31 | 14 |
 | 2026-10 | 19 | 12 |
 | 2026-09 | 6 | 5 |
@@ -54,13 +55,14 @@ Last updated: 2026-12-08
 ### Yearly (無制限)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026 | 235 | 88 |
+| 2026 | 236 | 89 |
 
 ## Clones
 
 ### Daily (最大14日保持)
 | Date | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
+| 2026-12-07 | 13 | 9 |
 | 2026-12-06 | 6 | 4 |
 | 2026-12-05 | 25 | 16 |
 | 2026-12-04 | 19 | 13 |
@@ -72,11 +74,11 @@ Last updated: 2026-12-08
 | 2026-11-28 | 6 | 4 |
 | 2026-11-27 | 7 | 4 |
 | 2026-11-26 | 3 | 3 |
-| 2026-11-25 | 17 | 12 |
 
 ### Weekly (最大14週保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
+| 2026-W50 | 13 | 9 |
 | 2026-W49 | 69 | 49 |
 | 2026-W48 | 71 | 46 |
 | 2026-W47 | 47 | 27 |
@@ -94,7 +96,7 @@ Last updated: 2026-12-08
 ### Monthly (最大12か月保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026-12 | 64 | 46 |
+| 2026-12 | 77 | 55 |
 | 2026-11 | 362 | 188 |
 | 2026-10 | 305 | 197 |
 | 2026-09 | 196 | 134 |
@@ -108,14 +110,14 @@ Last updated: 2026-12-08
 ### Yearly (無制限)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026 | 1947 | 1134 |
+| 2026 | 1960 | 1143 |
 
 ## Referrers
 
 ### Weekly (最大2週保持)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
-| 2026-W50 | github.com | 3 | 3 |
+| 2026-W50 | github.com | 6 | 6 |
 | 2026-W49 | github.com | 9 | 9 |
 | 2026-W49 | seto77.github.io | 5 | 5 |
 | 2026-W49 | mail.cjlu.edu.cn | 2 | 2 |
@@ -123,7 +125,7 @@ Last updated: 2026-12-08
 ### Monthly (最大3か月保持)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
-| 2026-12 | github.com | 12 | 12 |
+| 2026-12 | github.com | 15 | 15 |
 | 2026-12 | seto77.github.io | 5 | 5 |
 | 2026-12 | mail.cjlu.edu.cn | 2 | 2 |
 | 2026-11 | github.com | 75 | 63 |
@@ -138,7 +140,7 @@ Last updated: 2026-12-08
 ### Yearly (無制限)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
-| 2026 | github.com | 811 | 305 |
+| 2026 | github.com | 814 | 308 |
 | 2026 | Google | 351 | 92 |
 | 2026 | Bing | 111 | 89 |
 | 2026 | mail.cjlu.edu.cn | 13 | 13 |
@@ -150,9 +152,10 @@ Last updated: 2026-12-08
 ### Weekly (最大2週保持)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026-W50 | /seto77/PressureCalculator | Overview | 4 | 4 |
-| 2026-W50 | /seto77/PressureCalculator/releases | /releases | 4 | 4 |
-| 2026-W50 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 1 | 1 |
+| 2026-W50 | /seto77/PressureCalculator | Overview | 8 | 8 |
+| 2026-W50 | /seto77/PressureCalculator/releases | /releases | 8 | 8 |
+| 2026-W50 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 2 | 2 |
+| 2026-W50 | /seto77/PressureCalculator/blob/master/.gitignore | /blob/master/.gitignore | 1 | 1 |
 | 2026-W49 | /seto77/PressureCalculator | Overview | 20 | 20 |
 | 2026-W49 | /seto77/PressureCalculator/releases | /releases | 12 | 12 |
 | 2026-W49 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 6 | 6 |
@@ -161,10 +164,11 @@ Last updated: 2026-12-08
 ### Monthly (最大3か月保持)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026-12 | /seto77/PressureCalculator | Overview | 24 | 24 |
-| 2026-12 | /seto77/PressureCalculator/releases | /releases | 16 | 16 |
-| 2026-12 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 7 | 7 |
+| 2026-12 | /seto77/PressureCalculator | Overview | 28 | 28 |
+| 2026-12 | /seto77/PressureCalculator/releases | /releases | 20 | 20 |
+| 2026-12 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 8 | 8 |
 | 2026-12 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 4 | 4 |
+| 2026-12 | /seto77/PressureCalculator/blob/master/.gitignore | /blob/master/.gitignore | 1 | 1 |
 | 2026-11 | /seto77/PressureCalculator | Overview | 148 | 97 |
 | 2026-11 | /seto77/PressureCalculator/releases | /releases | 87 | 53 |
 | 2026-11 | /seto77/PressureCalculator/pulls | /pulls | 48 | 13 |
@@ -195,8 +199,8 @@ Last updated: 2026-12-08
 ### Yearly (無制限)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026 | /seto77/PressureCalculator | Overview | 587 | 449 |
-| 2026 | /seto77/PressureCalculator/releases | /releases | 311 | 263 |
+| 2026 | /seto77/PressureCalculator | Overview | 591 | 453 |
+| 2026 | /seto77/PressureCalculator/releases | /releases | 315 | 267 |
 | 2026 | /seto77/PressureCalculator/blob/master/PressureCalculatorSetup/setup.exe | /blob/master/PressureCalculatorSetup/setup.exe | 235 | 102 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup | /tree/master/PressureCalculatorSetup | 178 | 52 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculator | /tree/master/PressureCalculator | 149 | 88 |
@@ -208,7 +212,7 @@ Last updated: 2026-12-08
 | 2026 | /seto77/PressureCalculator/tree/master/Crystallography | /tree/master/Crystallography | 35 | 29 |
 | 2026 | /seto77/PressureCalculator/releases/tag/v.1.009 | /releases/tag/v.1.009 | 26 | 26 |
 | 2026 | /seto77/PressureCalculator/pull/2 | /pull/2 | 24 | 12 |
-| 2026 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 22 | 22 |
+| 2026 | /seto77/PressureCalculator/releases/tag/v.1.007 | /releases/tag/v.1.007 | 23 | 23 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculatorSetup.Wix | /tree/master/PressureCalculatorSetup.Wix | 19 | 19 |
 | 2026 | /seto77/PressureCalculator/tree/master/references | /tree/master/references | 17 | 11 |
 | 2026 | /seto77/PressureCalculator/commit/3dd41da7cac1be89c050cb4907b22296ad061f78 | /commit/3dd41da7cac1be89c050cb4907b22296ad061f78 | 14 | 14 |
@@ -217,7 +221,7 @@ Last updated: 2026-12-08
 | 2026 | /seto77/PressureCalculator/commit/21b0ee04dc9b837d0577b856d1245fb8933f34aa | /commit/21b0ee04dc9b837d0577b856d1245fb8933f34aa | 13 | 13 |
 | 2026 | /seto77/PressureCalculator/branches | /branches | 13 | 13 |
 | 2026 | /seto77/PressureCalculator/commits | /commits | 13 | 13 |
-| 2026 | /seto77/PressureCalculator/blob/master/.gitignore | /blob/master/.gitignore | 12 | 12 |
+| 2026 | /seto77/PressureCalculator/blob/master/.gitignore | /blob/master/.gitignore | 13 | 13 |
 | 2026 | /seto77/PressureCalculator/blob/master/README-PORTABLE.txt | /blob/master/README-PORTABLE.txt | 12 | 12 |
 | 2026 | /seto77/pressurecalculator/blob/HEAD/docs/src/zh-Hant/1-ruby-fluorescence.md | /blob/HEAD/docs/src/zh-Hant/1-ruby-fluorescence.md | 10 | 10 |
 | 2026 | /seto77/PressureCalculator/tree/master/PressureCalculator/ZIP | /tree/master/PressureCalculator/ZIP | 10 | 10 |
@@ -250,6 +254,7 @@ Last updated: 2026-12-08
 ### Daily (最大14日保持)
 | Date | Stars | Forks | Open Issues | Watchers |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-12-09 | 1 | 0 | 0 | 1 |
 | 2026-12-08 | 1 | 0 | 0 | 1 |
 | 2026-12-06 | 1 | 0 | 0 | 1 |
 | 2026-12-05 | 1 | 0 | 0 | 1 |
@@ -261,7 +266,6 @@ Last updated: 2026-12-08
 | 2026-11-28 | 1 | 0 | 0 | 1 |
 | 2026-11-27 | 1 | 0 | 0 | 1 |
 | 2026-11-26 | 1 | 0 | 0 | 1 |
-| 2026-11-25 | 1 | 0 | 0 | 1 |
 
 ### Weekly (最大14週保持)
 | Period | Stars | Forks | Open Issues | Watchers |
@@ -299,4 +303,4 @@ Last updated: 2026-12-08
 | ---- | ---- | ---- | ---- | ---- |
 | 2026 | 1 | 0 | 0 | 1 |
 
-<!-- meta: last_collected_paths=2026-12-08 last_collected_referrers=2026-12-08 -->
+<!-- meta: last_collected_paths=2026-12-09 last_collected_referrers=2026-12-09 -->
